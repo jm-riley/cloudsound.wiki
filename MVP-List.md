@@ -32,7 +32,7 @@ CloudSound, a SoundCloud clone, is a music sharing app that allows users to list
 
 - Logged in users can comment on others' songs
 
-### 7. Continuous Play progress bar (05/30/2019)
+### 7. Continuous Play progress bar (05/30/2019, 1 day)
 
 - Continuous play bar on bottom of page displays song progress and info
 
