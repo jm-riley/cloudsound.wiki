@@ -51,5 +51,4 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-- index on `[:song_id, :user_id], unique: true`
 - index on `:user_id, unique: true`
