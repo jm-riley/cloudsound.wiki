@@ -23,14 +23,16 @@ CloudSound, a SoundCloud clone, is a music sharing app that allows users to list
 
 - User page displays a list of all their songs
 
-### 5. Song Page (05/27/2019, 2 days)
+### 5. Song Page (05/27/2019, 1 days)
 
-- Song page displays all of songs comments
-- Has field to add comment if logged in
+- Song page displays song artwork
+- Has way to play song and will eventually display all user comments
 
-### 6. Comments (05/29/2019, 1 day)
+### 6. Comments (05/28/2019, 2 days)
 
 - Logged in users can comment on others' songs
+- Adding comments achieved from form on the song page
+- All of songs comments are displayed on song page
 
 ### 7. Continuous Play progress bar (05/30/2019, 1 day)
 
