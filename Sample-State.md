@@ -22,8 +22,7 @@
       2: {
         id: 2,
         title: 'olive your love',
-        artist_id: 1,
-        comment_ids: [4, 10, 14]
+        artist_id: 1
       }
     },
     comments: {
