@@ -11,7 +11,7 @@
 + `POST /api/users` - sign up user
 
 ### `songs`
-+ `GET /api/users/:id/songs` - returns songs created by user with id == :id
++ `GET /api/users/:id/songs` - returns songs created by user
 + `POST /api/users/:id/songs` - adds a song
 + `GET /api/songs/:song_id` - returns song info
 + `PATCH /api/songs/:id` - edit a song
